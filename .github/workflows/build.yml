@@ -1,7 +1,7 @@
 name: Build VoidLink IPA (unsigned)
 
 on:
-  workflow_dispatch:        # ручной запуск: Actions -> Build VoidLink IPA -> Run workflow
+  workflow_dispatch:
   push:
     branches: [ "Integration" ]
 
